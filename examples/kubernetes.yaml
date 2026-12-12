@@ -22,7 +22,7 @@ spec:
         seccompProfile: { type: RuntimeDefault }
       containers:
         - name: kumapulse
-          image: ghcr.io/daniel-gillis/kumapulse:latest
+          image: ghcr.io/dan-gillis-ai/kumapulse:latest
           securityContext:
             allowPrivilegeEscalation: false
             readOnlyRootFilesystem: true

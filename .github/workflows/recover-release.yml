@@ -22,6 +22,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - name: Verify source run, tag and completed builds
+        id: source
         run: |
           python3 - <<'PY'
           import json,os,re,urllib.request
@@ -41,6 +42,8 @@ jobs:
           artifacts=get('actions/runs/'+run_id+'/artifacts?per_page=100')['artifacts']
           wanted={'kumapulse-linux-amd64','kumapulse-linux-arm64','kumapulse-darwin-amd64','kumapulse-darwin-arm64'}
           assert wanted<={a['name'] for a in artifacts if not a['expired']},'A required artifact is missing or expired'
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as outputs:
+              outputs.write('image_tag='+tag.removeprefix('v')+'\n')
           print('Verified all five builds and four artifacts against the existing version tag.')
           PY
       - uses: actions/download-artifact@v4
@@ -67,6 +70,6 @@ jobs:
           generate_release_notes: true
           body: |
             Static binaries for Linux (musl, amd64/arm64) and macOS (amd64/arm64),
-            plus a multi-arch image at `ghcr.io/daniel-gillis/kumapulse:0.1.0`.
+            plus a multi-arch image at `ghcr.io/${{ github.repository_owner }}/kumapulse:${{ steps.source.outputs.image_tag }}`.
             Existing build artifacts were matched to this tag and verified against
             their SHA-256 checksums before publication.
