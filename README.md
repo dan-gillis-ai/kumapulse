@@ -29,7 +29,7 @@ $ docker run -d --name kumapulse \
     -v /path/to/uptime-kuma:/kuma:ro \
     -e KUMA_DB=/kuma/kuma.db \
     -p 9797:9797 \
-    ghcr.io/daniel-gillis/kumapulse:latest
+    ghcr.io/dan-gillis-ai/kumapulse:latest
 $ curl -s localhost:9797/metrics | head
 ```
 
@@ -55,7 +55,7 @@ turns them into the metric families a commercial SaaS would sell you.
 # docker-compose.yml
 services:
   kumapulse:
-    image: ghcr.io/daniel-gillis/kumapulse:latest
+    image: ghcr.io/dan-gillis-ai/kumapulse:latest
     restart: unless-stopped
     volumes:
       - /opt/uptime-kuma:/kuma:ro     # the whole directory, not just kuma.db
