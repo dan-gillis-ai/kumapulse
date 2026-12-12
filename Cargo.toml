@@ -19,8 +19,8 @@ categories = ["command-line-utilities", "development-tools::profiling"]
 # CVE-2026-119375 (uninitialised page-cache bytes when a crafted -wal is present).
 rusqlite = { version = "0.41", features = ["bundled"] }
 ureq = { version = "2.10", features = ["json", "tls"] }   # small blocking HTTP client, rustls
-serde = { version = "1", features = ["derive"] }
-serde_json = "1"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
 tiny_http = "0.12"                                        # minimal blocking HTTP server
 
 [profile.release]
