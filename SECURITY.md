@@ -7,7 +7,7 @@ with no runtime dependencies, so upgrading is a file replacement.
 
 ## Reporting a vulnerability
 
-Open a [private security advisory](https://github.com/daniel-gillis/kumapulse/security/advisories/new)
+Open a [private security advisory](https://github.com/dan-gillis-ai/kumapulse/security/advisories/new)
 or email the maintainer. Please do not open a public issue for anything
 exploitable.
 

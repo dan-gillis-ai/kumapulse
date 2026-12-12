@@ -19,7 +19,7 @@ FROM gcr.io/distroless/static-debian12:nonroot
 
 LABEL org.opencontainers.image.title="kumapulse" \
       org.opencontainers.image.description="Prometheus exporter for Uptime Kuma" \
-      org.opencontainers.image.source="https://github.com/daniel-gillis/kumapulse" \
+      org.opencontainers.image.source="https://github.com/dan-gillis-ai/kumapulse" \
       org.opencontainers.image.licenses="MIT OR Apache-2.0"
 
 COPY --from=builder /src/target/release/kumapulse /kumapulse

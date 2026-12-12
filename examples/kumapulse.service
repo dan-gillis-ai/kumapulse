@@ -1,6 +1,6 @@
 [Unit]
 Description=kumapulse — Prometheus exporter for Uptime Kuma
-Documentation=https://github.com/daniel-gillis/kumapulse
+Documentation=https://github.com/dan-gillis-ai/kumapulse
 After=network-online.target
 Wants=network-online.target
 

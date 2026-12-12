@@ -6,8 +6,8 @@
 
 **Prometheus metrics for Uptime Kuma — one static binary, no agent, no credentials.**
 
-[![CI](https://github.com/daniel-gillis/kumapulse/actions/workflows/ci.yml/badge.svg)](https://github.com/daniel-gillis/kumapulse/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/daniel-gillis/kumapulse)](https://github.com/daniel-gillis/kumapulse/releases)
+[![CI](https://github.com/dan-gillis-ai/kumapulse/actions/workflows/ci.yml/badge.svg)](https://github.com/dan-gillis-ai/kumapulse/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/dan-gillis-ai/kumapulse)](https://github.com/dan-gillis-ai/kumapulse/releases)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 [![Image size](https://img.shields.io/badge/image-~8%20MB-informational)](Dockerfile)
 [![Binary](https://img.shields.io/badge/binary-3.4%20MB-informational)](#performance)
@@ -75,7 +75,7 @@ kumapulse_monitor_up{monitor="Authentik",id="12",type="http",url="http://192.168
 ### Binary
 
 ```console
-$ curl -sSL https://github.com/daniel-gillis/kumapulse/releases/latest/download/kumapulse-linux-amd64 \
+$ curl -sSL https://github.com/dan-gillis-ai/kumapulse/releases/latest/download/kumapulse-linux-amd64 \
     -o /usr/local/bin/kumapulse && chmod +x /usr/local/bin/kumapulse
 $ KUMA_DB=/opt/uptime-kuma/kuma.db kumapulse
 kumapulse 0.1.0 reading sqlite /opt/uptime-kuma/kuma.db, listening on http://0.0.0.0:9797/metrics
