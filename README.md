@@ -68,8 +68,8 @@ services:
 ```console
 $ docker compose up -d
 $ curl -s localhost:9797/metrics | grep kumapulse_monitor_up | head -3
-kumapulse_monitor_up{monitor="HP01 Proxmox",id="1",type="port",url="192.168.68.11",group=""} 1
-kumapulse_monitor_up{monitor="Authentik",id="12",type="http",url="http://192.168.68.90:9000/-/health/ready/",group=""} 1
+kumapulse_monitor_up{monitor="Example hypervisor",id="1",type="port",url="hypervisor.example.net",group=""} 1
+kumapulse_monitor_up{monitor="Example identity service",id="12",type="http",url="http://identity.example.net:9000/-/health/ready/",group=""} 1
 ```
 
 ### Binary
